@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TtsClean — Red Deer, AB</title>
+  <meta name="description" content="TtsClean — Reliable, affordable residential cleaning in Red Deer and surrounding areas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <!-- ═══ CUSTOM SVG ICON LIBRARY ═══ -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+
+    <!-- Heart filled -->
+    <symbol id="ic-heart" viewBox="0 0 64 64">
+      <path d="M32 54s-26-16.5-26-30c0-8 6-14 13-14 4.5 0 8.5 2.5 11 6.5 2.5-4 6.5-6.5 11-6.5 7 0 13 6 13 14 0 13.5-26 30-26 30z"/>
+    </symbol>
+
+    <!-- Heart outline -->
+    <symbol id="ic-heart-o" viewBox="0 0 64 64">
+      <path d="M32 54s-26-16.5-26-30c0-8 6-14 13-14 4.5 0 8.5 2.5 11 6.5 2.5-4 6.5-6.5 11-6.5 7 0 13 6 13 14 0 13.5-26 30-26 30z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- Teddy bear face -->
+    <symbol id="ic-teddy" viewBox="0 0 64 64">
+      <!-- ears -->
+      <circle cx="13" cy="18" r="9" fill="currentColor" opacity="0.75"/>
+      <circle cx="51" cy="18" r="9" fill="currentColor" opacity="0.75"/>
+      <circle cx="13" cy="18" r="5" fill="currentColor" opacity="0.45"/>
+      <circle cx="51" cy="18" r="5" fill="currentColor" opacity="0.45"/>
+      <!-- head -->
+      <circle cx="32" cy="36" r="22" fill="currentColor"/>
+      <!-- muzzle -->
+      <ellipse cx="32" cy="43" rx="9" ry="6" fill="white" opacity="0.3"/>
+      <!-- eyes -->
+      <circle cx="24" cy="32" r="3" fill="white"/>
+      <circle cx="40" cy="32" r="3" fill="white"/>
+      <circle cx="25" cy="31" r="1.4" fill="currentColor" opacity="0.85"/>
+      <circle cx="41" cy="31" r="1.4" fill="currentColor" opacity="0.85"/>
+      <!-- nose -->
+      <ellipse cx="32" cy="41" rx="3" ry="2" fill="white" opacity="0.55"/>
+    </symbol>
+
+    <!-- Sparkle / shine -->
+    <symbol id="ic-sparkle" viewBox="0 0 64 64">
+      <path d="M32 6 L35 29 L58 32 L35 35 L32 58 L29 35 L6 32 L29 29 Z"/>
+      <circle cx="50" cy="14" r="3"/>
+      <circle cx="14" cy="50" r="2.5"/>
+    </symbol>
+
+    <!-- Shield -->
+    <symbol id="ic-shield" viewBox="0 0 64 64">
+      <path d="M32 6 L54 14 L54 34 C54 46 43 56 32 60 C21 56 10 46 10 34 L10 14 Z"/>
+      <path d="M22 32 L28 38 L42 24" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- House -->
+    <symbol id="ic-house" viewBox="0 0 64 64">
+      <path d="M32 8 L56 28 L50 28 L50 56 L14 56 L14 28 L8 28 Z"/>
+      <rect x="24" y="38" width="16" height="18" rx="3" fill="white" opacity="0.3"/>
+      <!-- small heart on door -->
+      <path d="M32 43 C32 43 28 40.5 28 38.5 C28 37 29.2 36 30.5 36 C31.2 36 31.8 36.4 32 37 C32.2 36.4 32.8 36 33.5 36 C34.8 36 36 37 36 38.5 C36 40.5 32 43 32 43 Z" fill="white" opacity="0.6"/>
+    </symbol>
+
+    <!-- Cleaning spray bottle -->
+    <symbol id="ic-spray" viewBox="0 0 64 64">
+      <rect x="28" y="28" width="20" height="30" rx="4" fill="currentColor"/>
+      <rect x="30" y="20" width="12" height="12" rx="2" fill="currentColor" opacity="0.7"/>
+      <path d="M30 24 L18 16 L14 20 L26 26" fill="currentColor" opacity="0.8"/>
+      <rect x="14" y="12" width="12" height="6" rx="2" fill="currentColor" opacity="0.6"/>
+      <!-- sparkle drops -->
+      <circle cx="10" cy="22" r="2" fill="currentColor" opacity="0.5"/>
+      <circle cx="8" cy="28" r="1.5" fill="currentColor" opacity="0.4"/>
+      <circle cx="6" cy="18" r="1.2" fill="currentColor" opacity="0.35"/>
+    </symbol>
+
+    <!-- Mop / broom -->
+    <symbol id="ic-mop" viewBox="0 0 64 64">
+      <rect x="30" y="8" width="5" height="34" rx="2.5" fill="currentColor"/>
+      <path d="M18 42 Q32 48 46 42 L44 58 Q32 64 20 58 Z" fill="currentColor" opacity="0.8"/>
+      <path d="M20 58 L22 64 M26 60 L27 66 M32 62 L32 68 M38 60 L37 66 M44 58 L42 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    </symbol>
+
+    <!-- Dollar coin / pricing icon -->
+    <symbol id="ic-dollar" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="26" fill="currentColor"/>
+      <!-- Flipped Correct Dollar Sign -->
+      <path d="M32 14 L32 50 M41 23 C41 18.5 37 18 32 18 C27 18 23 19.5 23 24 C23 31 41 31 41 39 C41 44.5 37 46 32 46 C27 46 23 44.5 23 40" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- Calendar -->
+    <symbol id="ic-calendar" viewBox="0 0 64 64">
+      <rect x="8" y="14" width="48" height="44" rx="6" fill="currentColor"/>
+      <rect x="8" y="14" width="48" height="16" rx="6" fill="currentColor" opacity="0.5"/>
+      <rect x="8" y="22" width="48" height="8" fill="currentColor" opacity="0.5"/>
+      <circle cx="21" cy="8" r="4" fill="currentColor"/>
+      <circle cx="43" cy="8" r="4" fill="currentColor"/>
+      <rect x="17" cy="8" y="6" width="30" height="4" rx="2" fill="currentColor" opacity="0.4"/>
+      <!-- dots -->
+      <circle cx="22" cy="40" r="3" fill="white" opacity="0.7"/>
+      <circle cx="32" cy="40" r="3" fill="white" opacity="0.7"/>
+      <circle cx="42" cy="40" r="3" fill="white" opacity="0.7"/>
+      <circle cx="22" cy="50" r="3" fill="white" opacity="0.7"/>
+      <circle cx="32" cy="50" r="3" fill="white" opacity="0.7"/>
+    </symbol>
+
+    <!-- Phone -->
+    <symbol id="ic-phone" viewBox="0 0 64 64">
+      <path d="M16 8 C14 8 12 10 12 12 L12 52 C12 54 14 56 16 56 L48 56 C50 56 52 54 52 52 L52 12 C52 10 50 8 48 8 Z" fill="currentColor"/>
+      <rect x="16" y="14" width="32" height="30" rx="2" fill="white" opacity="0.2"/>
+      <circle cx="32" cy="50" r="3" fill="white" opacity="0.5"/>
+    </symbol>
+
+    <!-- Mail envelope -->
+    <symbol id="ic-mail" viewBox="0 0 64 64">
+      <rect x="8" y="16" width="48" height="36" rx="5" fill="currentColor"/>
+      <path d="M8 20 L32 36 L56 20" fill="none" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- Location pin -->
+    <symbol id="ic-pin" viewBox="0 0 64 64">
+      <path d="M32 6 C20 6 12 16 12 26 C12 40 32 58 32 58 C32 58 52 40 52 26 C52 16 44 6 32 6 Z" fill="currentColor"/>
+      <circle cx="32" cy="26" r="8" fill="white" opacity="0.35"/>
+    </symbol>
+
+    <!-- Check circle -->
+    <symbol id="ic-check" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="26" fill="currentColor"/>
+      <path d="M20 32 L28 40 L44 22" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <!-- Leaf (eco) -->
+    <symbol id="ic-leaf" viewBox="0 0 64 64">
+      <path d="M54 10 C54 10 54 40 32 50 C20 56 10 54 10 54 C10 54 10 30 28 20 C40 14 54 10 54 10 Z" fill="currentColor"/>
+      <path d="M10 54 L32 32" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+    </symbol>
+
+    <!-- Star / award -->
+    <symbol id="ic-star" viewBox="0 0 64 64">
+      <path d="M32 8 L37.5 23.5 L54 24 L41.5 35 L45.5 51 L32 42 L18.5 51 L22.5 35 L10 24 L26.5 23.5 Z" fill="currentColor"/>
+    </symbol>
+
+    <!-- Bubbles (soap) -->
+    <symbol id="ic-bubbles" viewBox="0 0 64 64">
+      <circle cx="22" cy="38" r="16" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="22" cy="38" r="10" fill="currentColor" opacity="0.12"/>
+      <circle cx="44" cy="24" r="12" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="44" cy="24" r="7" fill="currentColor" opacity="0.1"/>
+      <circle cx="48" cy="46" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="20" cy="20" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <!-- shine dots -->
+      <circle cx="17" cy="34" r="2" fill="white" opacity="0.5"/>
+      <circle cx="40" cy="20" r="1.5" fill="white" opacity="0.5"/>
+    </symbol>
+
+  </svg>
+  <!-- ═══ END ICON LIBRARY ═══ -->
+</head>
+<body>
+
+  <!-- Deco bubbles bg -->
+  <div class="bg-bubbles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <header id="site-header">
+    <div class="header-inner">
+
+      <a href="#" class="site-logo" data-tab="home">
+        <span class="logo-script">Tts</span>
+        <span class="logo-word">Clean</span>
+        <svg class="logo-heart"><use href="#ic-heart"/></svg>
+      </a>
+
+      <nav class="tab-nav" id="tabNav">
+        <button class="tab-btn active" data-tab="home">Home</button>
+        <button class="tab-btn" data-tab="services">Services</button>
+        <button class="tab-btn" data-tab="pricing">Pricing</button>
+        <button class="tab-btn" data-tab="about">About</button>
+        <button class="tab-btn tab-btn--cta" data-tab="book">Book Now</button>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+    <!-- Mobile drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <button class="tab-btn" data-tab="home">Home</button>
+      <button class="tab-btn" data-tab="services">Services</button>
+      <button class="tab-btn" data-tab="pricing">Pricing</button>
+      <button class="tab-btn" data-tab="about">About</button>
+      <button class="tab-btn tab-btn--cta" data-tab="book">Book Now</button>
+    </div>
+  </header>
+
+  <!-- ═══════════════ MAIN CONTENT ═══════════════ -->
+  <main id="main-content">
+
+    <!-- Global Back Bar (Appears when navigating from quick cards) -->
+    <div id="globalBackBar" class="back-bar" hidden>
+      <div class="back-bar-inner">
+        <button id="backBtn" class="back-btn">
+          <svg><use href="#ic-heart"/></svg> ← Back to Home
+        </button>
+      </div>
+    </div>
+
+    <!-- ══════════ TAB: HOME ══════════ -->
+    <div class="tab-panel active" id="panel-home">
+
+      <!-- Hero Section -->
+      <section class="hero-v2">
+        <div class="hero-v2-grid">
+          
+          <div class="hero-v2-text">
+            <div class="cute-badge">
+              <svg><use href="#ic-heart"/></svg>
+              <span>Red Deer's #1 Choice for Clean Spaces</span>
+            </div>
+            <h1 class="hero-v2-h1">
+              <span class="h1-script-v2">Tts</span>Clean
+            </h1>
+            <p class="hero-v2-tagline">
+              <svg class="inline-heart"><use href="#ic-heart"/></svg>
+              A cleaner home, a better life.
+              <svg class="inline-heart"><use href="#ic-heart"/></svg>
+            </p>
+            <p class="hero-v2-desc">
+              Professional, reliable, and affordable residential cleaning tailored for homeowners, renters, and property managers across Red Deer and surrounding areas.
+            </p>
+
+            <div class="hero-v2-cta-row">
+              <button class="btn-primary btn-v2" data-tab="book">
+                <svg><use href="#ic-calendar"/></svg> Book Free Consultation
+              </button>
+              <button class="btn-outline btn-v2" data-tab="pricing">
+                <svg><use href="#ic-dollar"/></svg> See Pricing & Promos
+              </button>
+            </div>
+
+            <!-- Quick Trust Bar -->
+            <div class="hero-trust-row">
+              <div class="ht-item"><svg><use href="#ic-shield"/></svg> Trusted & Insured</div>
+              <div class="ht-item"><svg><use href="#ic-sparkle"/></svg> 100% Detail Oriented</div>
+              <div class="ht-item"><svg><use href="#ic-heart"/></svg> Satisfaction Guaranteed</div>
+            </div>
+          </div>
+
+          <!-- Hero Mascot Showcase -->
+          <div class="hero-v2-mascot-box">
+            <div class="mascot-frame">
+              <div class="mascot-aura"></div>
+              <img src="mascot.png" alt="TtsClean Mascot" class="hero-mascot-v2" />
+              <div class="sticker-promo">
+                <strong>$20/hr</strong>
+                <span>First 6 Hours!</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Home Section 2: Explore Tabs Quick Navigation Grid -->
+      <section class="home-explore-section">
+        <div class="home-sec-title">
+          <h2>
+            Explore What We Do
+            <svg class="title-heart"><use href="#ic-heart"/></svg>
+          </h2>
+          <p>Everything you need for a spotless, healthy home environment.</p>
+        </div>
+
+        <div class="home-cards-3col">
+
+          <div class="explore-card" data-tab="services">
+            <div class="ec-icon-box"><svg><use href="#ic-house"/></svg></div>
+            <span class="ec-pill">Services</span>
+            <h3>Residential Cleanings</h3>
+            <p>Weekly, bi-weekly, or monthly custom upkeep for kitchens, baths, floors, and living spaces.</p>
+            <span class="ec-action">View All 9 Services →</span>
+          </div>
+
+          <div class="explore-card explore-card--highlight" data-tab="pricing">
+            <div class="ec-icon-box"><svg><use href="#ic-dollar"/></svg></div>
+            <span class="ec-pill ec-pill--promo">Limited Promo</span>
+            <h3>Intro Discount & Rates</h3>
+            <p>First 6 hours at only $20/hr! View standard hourly rates & move-in flat rate bundles.</p>
+            <span class="ec-action">Check Pricing Table →</span>
+          </div>
+
+          <div class="explore-card" data-tab="about">
+            <div class="ec-icon-box"><svg><use href="#ic-leaf"/></svg></div>
+            <span class="ec-pill">Why Choose Us</span>
+            <h3>Eco-Friendly & Trusted</h3>
+            <p>We bring all our own professional vacuums, mops, microfiber cloths & eco-safe products.</p>
+            <span class="ec-action">Learn About Us →</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Home Section 3: Rich 4-Step Process & Guarantee -->
+      <section class="home-process-section">
+        <div class="home-sec-title">
+          <div class="cute-badge"><svg><use href="#ic-sparkle"/></svg> Simple & Hassle-Free</div>
+          <h2>
+            How It Works
+            <svg class="title-sparkle"><use href="#ic-sparkle"/></svg>
+          </h2>
+          <p>From your first message to a sparkling clean home in 4 easy steps.</p>
+        </div>
+
+        <div class="process-timeline">
+          
+          <div class="step-card-v2">
+            <div class="step-badge-v2">Step 1</div>
+            <div class="step-icon-v2"><svg><use href="#ic-calendar"/></svg></div>
+            <h4>Book or Inquire</h4>
+            <p>Fill out our quick 1-minute form online or call us directly. Tell us what your home needs!</p>
+            <div class="step-tags">
+              <span>Instant Confirmation</span>
+              <span>Free Consultation</span>
+            </div>
+          </div>
+
+          <div class="step-connector"><svg><use href="#ic-heart"/></svg></div>
+
+          <div class="step-card-v2">
+            <div class="step-badge-v2">Step 2</div>
+            <div class="step-icon-v2"><svg><use href="#ic-check"/></svg></div>
+            <h4>Custom Plan & Date</h4>
+            <p>We confirm your preferred date, time, and custom cleaning priorities so everything is clear.</p>
+            <div class="step-tags">
+              <span>Transparent Pricing</span>
+              <span>No Hidden Fees</span>
+            </div>
+          </div>
+
+          <div class="step-connector"><svg><use href="#ic-heart"/></svg></div>
+
+          <div class="step-card-v2">
+            <div class="step-badge-v2">Step 3</div>
+            <div class="step-icon-v2"><svg><use href="#ic-spray"/></svg></div>
+            <h4>We Scrub & Polish</h4>
+            <p>Our trusted cleaner arrives on time with all eco-friendly supplies, vacuums, and mops.</p>
+            <div class="step-tags">
+              <span>Eco-Friendly</span>
+              <span>Supplies Included</span>
+            </div>
+          </div>
+
+          <div class="step-connector"><svg><use href="#ic-heart"/></svg></div>
+
+          <div class="step-card-v2 step-card-v2--highlight">
+            <div class="step-badge-v2 step-badge-v2--pink">Step 4</div>
+            <div class="step-icon-v2 step-icon-v2--pink"><svg><use href="#ic-heart"/></svg></div>
+            <h4>Relax & Enjoy!</h4>
+            <p>Walk into a fresh, spotless, and sanitized home with complete satisfaction guaranteed.</p>
+            <div class="step-tags">
+              <span>100% Satisfaction</span>
+              <span>Clean Spaces ♡</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Reassurance Banner -->
+        <div class="process-guarantee-box">
+          <div class="pgb-icon"><svg><use href="#ic-shield"/></svg></div>
+          <div class="pgb-text">
+            <h3>Your Peace of Mind is Guaranteed</h3>
+            <p>Not 100% happy with any area we cleaned? Let us know within 24 hours and we'll come back and re-clean it for free — no questions asked!</p>
+          </div>
+          <button class="btn-primary btn-sm" data-tab="book">Book Your Clean Now</button>
+        </div>
+      </section>
+
+      <!-- Home Section 4: Who We Serve Bar -->
+      <section class="home-target-section">
+        <div class="target-bar-inner">
+          <h3>Proudly Cleaning For:</h3>
+          <div class="target-chips-row">
+            <span><svg><use href="#ic-house"/></svg> Homeowners</span>
+            <span><svg><use href="#ic-shield"/></svg> Renters & Landlords</span>
+            <span><svg><use href="#ic-teddy"/></svg> Seniors</span>
+            <span><svg><use href="#ic-heart"/></svg> Busy Families</span>
+            <span><svg><use href="#ic-star"/></svg> Realtors</span>
+            <span><svg><use href="#ic-sparkle"/></svg> Airbnb Hosts</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ══════════ TAB: SERVICES ══════════ -->
+    <div class="tab-panel" id="panel-services">
+      <div class="panel-hero panel-hero--rose">
+        <div class="ph-inner">
+          <div class="ph-deco">
+            <svg><use href="#ic-spray"/></svg>
+          </div>
+          <h2>Services We Offer</h2>
+          <p>From a quick tidy to a full deep clean — we've got every corner covered.</p>
+        </div>
+      </div>
+
+      <div class="panel-body">
+        <div class="services-grid">
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-house"/></svg>
+              </div>
+              <div class="svc-tag">Most Popular</div>
+            </div>
+            <h3>Regular Residential Cleaning</h3>
+            <p class="svc-summary">Weekly, bi-weekly, or monthly upkeep to keep your home constantly fresh & spotless.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Dusting all accessible surfaces & furniture</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Vacuuming & washing all floors & rugs</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Complete bathroom sanitization & mirror polish</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Kitchen counter wipe-down & sink scrub</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Trash emptying & liner replacement</div>
+            </div>
+          </div>
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-sparkle"/></svg>
+              </div>
+            </div>
+            <h3>One-Time Deep Cleaning</h3>
+            <p class="svc-summary">A total top-to-bottom reset for homes that need extra love and detailed attention.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Detailed dusting of light fixtures & ceiling fans</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Deep scrub of grout, tiles & shower glass</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Hand-wiping cabinet doors & drawer fronts</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Scrubbing baseboards, door frames & light switches</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Under & behind accessible furniture cleaning</div>
+            </div>
+          </div>
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-heart"/></svg>
+              </div>
+            </div>
+            <h3>Move-In Cleaning</h3>
+            <p class="svc-summary">Start your brand new chapter in a 100% sanitized, fresh, and welcoming space.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Sanitizing inside & outside all empty cabinets</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Full kitchen & appliance interior sanitization</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Deep bath & shower disinfection for peace of mind</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Washing all closet shelving, doors & tracks</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Complete floor deep vacuum & steam mop</div>
+            </div>
+          </div>
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-mop"/></svg>
+              </div>
+            </div>
+            <h3>Move-Out Cleaning</h3>
+            <p class="svc-summary">Get your security deposit back or impress buyers with a flawless farewell clean.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Detailed cleaning of all empty rooms & closets</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Removing scuffs from walls, doors & trim</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Scrubbing stovetop, oven exterior & range hood</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Thorough window sill & window track wiping</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Final sweep & mop of garages / entryways</div>
+            </div>
+          </div>
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-check"/></svg>
+              </div>
+            </div>
+            <h3>Rental Property Turnovers</h3>
+            <p class="svc-summary">Fast, reliable 5-star turnovers for Airbnb, VRBO, and long-term rental landlords.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Quick turnaround to minimize vacancy time</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Restocking essentials & linen changing</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> High-touch surface disinfection (remotes, handles)</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Detail check for guest readiness & perfection</div>
+            </div>
+          </div>
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-bubbles"/></svg>
+              </div>
+            </div>
+            <h3>Apartment & Condo Cleaning</h3>
+            <p class="svc-summary">Tailored cleaning designed specifically for compact and condo-style living spaces.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Efficient cleaning optimized for cozy layouts</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Balcony door glass & interior window wiping</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Compact kitchen & bathroom deep sanitization</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Dusting high-shelving, media units & decor</div>
+            </div>
+          </div>
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-spray"/></svg>
+              </div>
+            </div>
+            <h3>Post-Renovation Cleaning</h3>
+            <p class="svc-summary">Eliminate drywall dust and construction debris so you can enjoy your new space.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Multi-stage drywall dust vacuuming & wiping</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Cleaning inside vents, registers & light fixtures</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Removing paint splatters & tape residue</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Polishing brand new fixtures, chrome & glass</div>
+            </div>
+          </div>
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-star"/></svg>
+              </div>
+            </div>
+            <h3>Interior Appliance Cleaning</h3>
+            <p class="svc-summary">Restore your kitchen appliances to grease-free, food-safe, sparkling perfection.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Oven: Baked-on grease removal & rack scrub</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Fridge: Shelf removal, sanitizing & door seals</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Microwave: Interior steam clean & plate wash</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Exterior stainless steel polish & fingerprint wipe</div>
+            </div>
+          </div>
+
+          <div class="svc-card">
+            <div class="svc-head-row">
+              <div class="svc-icon-wrap">
+                <svg><use href="#ic-shield"/></svg>
+              </div>
+            </div>
+            <h3>Baseboards, Doors & Windows</h3>
+            <p class="svc-summary">The extra details that make your whole home feel brand new and extra polished.</p>
+            <div class="svc-checklist">
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Hand-washing all baseboards & door frames</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Interior window glass streak-free shine</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Vacuuming & wiping dirt from window tracks</div>
+              <div class="chk-item"><svg><use href="#ic-check"/></svg> Wiping down interior doors & hardware</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Who we serve -->
+        <div class="who-section">
+          <div class="who-header">
+            <svg class="who-teddy"><use href="#ic-teddy"/></svg>
+            <div>
+              <h3>Who We Love Helping</h3>
+              <p>We clean for all kinds of wonderful people across Red Deer.</p>
+            </div>
+          </div>
+          <div class="who-grid">
+            <div class="who-chip"><svg><use href="#ic-house"/></svg> Homeowners</div>
+            <div class="who-chip"><svg><use href="#ic-heart"/></svg> Renters</div>
+            <div class="who-chip"><svg><use href="#ic-teddy"/></svg> Seniors</div>
+            <div class="who-chip"><svg><use href="#ic-heart"/></svg> Busy Families</div>
+            <div class="who-chip"><svg><use href="#ic-star"/></svg> Realtors</div>
+            <div class="who-chip"><svg><use href="#ic-check"/></svg> Property Managers</div>
+            <div class="who-chip"><svg><use href="#ic-shield"/></svg> Landlords</div>
+            <div class="who-chip"><svg><use href="#ic-sparkle"/></svg> Airbnb Hosts</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════ TAB: PRICING ══════════ -->
+    <div class="tab-panel" id="panel-pricing">
+      <div class="panel-hero panel-hero--pink">
+        <div class="ph-inner">
+          <div class="ph-deco">
+            <svg><use href="#ic-dollar"/></svg>
+          </div>
+          <h2>Transparent Pricing</h2>
+          <p>No hidden fees. Ever. What you see is exactly what you pay.</p>
+        </div>
+      </div>
+
+      <div class="panel-body">
+
+        <!-- Promo Banner -->
+        <div class="promo-banner">
+          <div class="promo-left">
+            <svg class="promo-heart"><use href="#ic-heart"/></svg>
+            <div>
+              <p class="promo-eyebrow">Limited Time Special Promo</p>
+              <h3>First 6 hours of cleaning at a discounted rate!</h3>
+            </div>
+          </div>
+          <div class="promo-rates">
+            <div class="rate-block rate-featured">
+              <span class="rate-label">First 6 Hours</span>
+              <span class="rate-price">$20<em>/hr</em></span>
+              <span class="rate-note">Special intro discount</span>
+            </div>
+            <div class="rate-arrow">
+              <svg><use href="#ic-heart"/></svg>
+            </div>
+            <div class="rate-block">
+              <span class="rate-label">After 6 Hours</span>
+              <span class="rate-price">$25<em>/hr</em></span>
+              <span class="rate-note">Standard rate</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hourly rates -->
+        <div class="pricing-section">
+          <div class="pricing-section-head">
+            <svg><use href="#ic-sparkle"/></svg>
+            <div>
+              <h3>Standard & Deep Hourly Rates</h3>
+              <p class="ps-sub">Ideal for flexible schedules, custom task lists, or ongoing maintenance.</p>
+            </div>
+          </div>
+          <div class="hourly-grid">
+            <div class="hourly-card">
+              <div class="hc-icon-wrap"><svg><use href="#ic-spray"/></svg></div>
+              <h4>Standard Residential Cleaning</h4>
+              <div class="hc-rate">$40 – $45<span>/hr</span></div>
+              <p class="hc-desc">Perfect for regular weekly, bi-weekly, or monthly home maintenance.</p>
+              <div class="hc-includes">
+                <div class="hc-inc-item"><svg><use href="#ic-check"/></svg> All eco-friendly supplies included</div>
+                <div class="hc-inc-item"><svg><use href="#ic-check"/></svg> Custom room-by-room priority list</div>
+                <div class="hc-inc-item"><svg><use href="#ic-check"/></svg> Consistent, trusted cleaner every time</div>
+              </div>
+            </div>
+
+            <div class="hourly-card hourly-card--feat">
+              <div class="hc-badge">Most Popular</div>
+              <div class="hc-icon-wrap"><svg><use href="#ic-sparkle"/></svg></div>
+              <h4>Deep Cleaning</h4>
+              <div class="hc-rate">$45 – $55<span>/hr</span></div>
+              <p class="hc-desc">Top-to-bottom thorough scrub for homes needing a fresh, detailed reset.</p>
+              <div class="hc-includes">
+                <div class="hc-inc-item"><svg><use href="#ic-check"/></svg> Heavy grease & grout scrubbing included</div>
+                <div class="hc-inc-item"><svg><use href="#ic-check"/></svg> Detailed baseboard & fixture hand-wiping</div>
+                <div class="hc-inc-item"><svg><use href="#ic-check"/></svg> Includes high-reach & hidden area dusting</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Move in/out flat rates -->
+        <div class="pricing-section">
+          <div class="pricing-section-head">
+            <svg><use href="#ic-house"/></svg>
+            <div>
+              <h3>Move-In / Move-Out Flat Rate Bundles</h3>
+              <p class="ps-sub">Guaranteed flat rate pricing — zero surprise costs regardless of how long it takes.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Home Layout & Size</th>
+                  <th>Included Highlights</th>
+                  <th>Starting Price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Studio / 1 Bedroom</strong></td>
+                  <td>Full deep clean, inside empty cabinets & appliances</td>
+                  <td class="price-cell">$180 – $225</td>
+                </tr>
+                <tr>
+                  <td><strong>2 Bedroom</strong></td>
+                  <td>Full bath & kitchen sanitization, baseboards & tracks</td>
+                  <td class="price-cell">$250 – $350</td>
+                </tr>
+                <tr>
+                  <td><strong>3 Bedroom</strong></td>
+                  <td>Complete multi-level clean, doors, trim & scuff wiping</td>
+                  <td class="price-cell">$350 – $450</td>
+                </tr>
+                <tr>
+                  <td><strong>4 Bedroom</strong></td>
+                  <td>Comprehensive top-to-bottom move-out guarantee</td>
+                  <td class="price-cell">$450 – $600</td>
+                </tr>
+                <tr class="custom-row">
+                  <td><strong>Large / Executive Homes</strong></td>
+                  <td>Tailored package suited for larger square footage</td>
+                  <td class="price-cell">Custom Quote <svg class="table-heart"><use href="#ic-heart"/></svg></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Add-ons -->
+        <div class="pricing-section">
+          <div class="pricing-section-head">
+            <svg><use href="#ic-star"/></svg>
+            <div>
+              <h3>✨ Optional Add-On Extras</h3>
+              <p class="ps-sub">Add any of these custom extras to your cleaning service!</p>
+            </div>
+          </div>
+          <div class="addons-grid">
+            <div class="addon-card">
+              <div class="addon-icon"><svg><use href="#ic-star"/></svg></div>
+              <div class="addon-info">
+                <h4>Inside Oven</h4>
+                <p>Degreased & rack scrubbed</p>
+                <span>$40 – $60</span>
+              </div>
+            </div>
+            <div class="addon-card">
+              <div class="addon-icon"><svg><use href="#ic-sparkle"/></svg></div>
+              <div class="addon-info">
+                <h4>Inside Refrigerator</h4>
+                <p>Shelves washed & disinfected</p>
+                <span>$30 – $50</span>
+              </div>
+            </div>
+            <div class="addon-card">
+              <div class="addon-icon"><svg><use href="#ic-bubbles"/></svg></div>
+              <div class="addon-info">
+                <h4>Interior Windows</h4>
+                <p>Streak-free glass shine</p>
+                <span>$5 – $10 / window</span>
+              </div>
+            </div>
+            <div class="addon-card">
+              <div class="addon-icon"><svg><use href="#ic-spray"/></svg></div>
+              <div class="addon-info">
+                <h4>Wall Washing</h4>
+                <p>Scuff & mark removal</p>
+                <span>Starting at $75</span>
+              </div>
+            </div>
+            <div class="addon-card">
+              <div class="addon-icon"><svg><use href="#ic-mop"/></svg></div>
+              <div class="addon-info">
+                <h4>Garage Sweep-Out</h4>
+                <p>Cobwebs & floor sweep</p>
+                <span>Starting at $50</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ═══ INTERACTIVE INSTANT COST ESTIMATOR WIDGET ═══ -->
+        <div class="pricing-section estimator-box">
+          <div class="pricing-section-head">
+            <svg><use href="#ic-sparkle"/></svg>
+            <div>
+              <h3>✨ Instant Price Estimator</h3>
+              <p class="ps-sub">Select your home size and service to calculate an instant estimated total!</p>
+            </div>
+          </div>
+
+          <div class="estimator-card">
+            <div class="est-inputs-grid">
+              <div class="est-field">
+                <label for="calcService">Service Needed</label>
+                <select id="calcService" class="est-select">
+                  <option value="regular">Regular Residential Clean ($40/hr)</option>
+                  <option value="deep">One-Time Deep Clean ($45/hr)</option>
+                  <option value="move">Move-In / Move-Out Clean (Flat Rate)</option>
+                </select>
+              </div>
+
+              <div class="est-field">
+                <label for="calcBedrooms">Home Size (Bedrooms)</label>
+                <select id="calcBedrooms" class="est-select">
+                  <option value="1">1 Bedroom / Studio</option>
+                  <option value="2" selected>2 Bedrooms</option>
+                  <option value="3">3 Bedrooms</option>
+                  <option value="4">4 Bedrooms +</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="est-checkboxes-row">
+              <span class="est-addons-title">Add Extra Services:</span>
+              <label class="est-check-label">
+                <input type="checkbox" id="calcOven" /> Inside Oven (+$45)
+              </label>
+              <label class="est-check-label">
+                <input type="checkbox" id="calcFridge" /> Inside Fridge (+$35)
+              </label>
+              <label class="est-check-label">
+                <input type="checkbox" id="calcWindows" /> Windows (+$30)
+              </label>
+            </div>
+
+            <div class="est-result-bar">
+              <div class="est-res-text">
+                <span>Estimated Total:</span>
+                <strong id="calcTotal">$115</strong>
+                <small id="calcBreakdown">Est. 2 hrs @ $40/hr</small>
+              </div>
+              <button id="calcBookBtn" class="btn-primary">
+                <svg><use href="#ic-calendar"/></svg> Book This Clean Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════ TAB: ABOUT ══════════ -->
+    <div class="tab-panel" id="panel-about">
+      <div class="panel-hero panel-hero--soft">
+        <div class="ph-inner">
+          <div class="ph-deco">
+            <svg><use href="#ic-teddy"/></svg>
+          </div>
+          <h2>About TtsClean</h2>
+          <p>Clean spaces. Happy faces. That's what we're all about.</p>
+        </div>
+      </div>
+
+      <div class="panel-body">
+        
+        <!-- Interactive Story Section -->
+        <div class="about-story-section">
+          
+          <!-- Story Block 1: Mission -->
+          <div class="story-card">
+            <div class="sc-badge"><svg><use href="#ic-heart"/></svg> Our Core Values</div>
+            <div class="sc-content">
+              <div class="sc-icon"><svg><use href="#ic-heart"/></svg></div>
+              <h3>Our Mission Statement</h3>
+              <p class="sc-lead">
+                Clean Spaces. Happy Faces.
+                <svg class="inline-heart"><use href="#ic-heart"/></svg>
+              </p>
+              <p class="sc-desc">To provide reliable, affordable, and high-quality residential cleaning services that help homeowners, tenants, landlords, and property managers maintain clean, healthy, and welcoming spaces.</p>
+            </div>
+          </div>
+
+          <!-- Story Block 2: Mascot spotlight -->
+          <div class="story-card story-card--mascot">
+            <div class="about-visual">
+              <div class="about-img-frame">
+                <img src="mascot.png" alt="TtsClean mascot" class="about-mascot" />
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Scroll Reveal Section 2: Why Choose Us (Interactive 4-Card Grid) -->
+        <div class="about-scroll-block">
+          <div class="asb-head">
+            <svg><use href="#ic-shield"/></svg>
+            <div>
+              <h3>Why Choose TtsClean?</h3>
+              <p>Hover over each card below to see what makes us special!</p>
+            </div>
+          </div>
+
+          <div class="interactive-grid">
+
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="fc-icon"><svg><use href="#ic-shield"/></svg></div>
+                  <h4>Trusted & Reliable</h4>
+                  <span class="fc-hint"><span class="fc-hint-suffix">Hover</span> to see</span>
+                </div>
+                <div class="flip-back">
+                  <svg class="fb-icon"><use href="#ic-check"/></svg>
+                  <h4>On-Time Always</h4>
+                  <p>You can count on us to show up on time and get the job done right every single clean.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="fc-icon"><svg><use href="#ic-sparkle"/></svg></div>
+                  <h4>Attention to Detail</h4>
+                  <span class="fc-hint"><span class="fc-hint-suffix">Hover</span> to see</span>
+                </div>
+                <div class="flip-back">
+                  <svg class="fb-icon"><use href="#ic-star"/></svg>
+                  <h4>Every Nook & Cranny</h4>
+                  <p>We don't just clean — we care about the little things others miss. Spotless guaranteed!</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="fc-icon"><svg><use href="#ic-heart"/></svg></div>
+                  <h4>Satisfaction Guaranteed</h4>
+                  <span class="fc-hint"><span class="fc-hint-suffix">Hover</span> to see</span>
+                </div>
+                <div class="flip-back">
+                  <svg class="fb-icon"><use href="#ic-heart"/></svg>
+                  <h4>Happiness First</h4>
+                  <p>Your satisfaction is our priority. If you're not happy, we'll make it right — no stress!</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="fc-icon"><svg><use href="#ic-dollar"/></svg></div>
+                  <h4>Affordable & Transparent</h4>
+                  <span class="fc-hint"><span class="fc-hint-suffix">Hover</span> to see</span>
+                </div>
+                <div class="flip-back">
+                  <svg class="fb-icon"><use href="#ic-dollar"/></svg>
+                  <h4>No Hidden Fees</h4>
+                  <p>Honest pricing with zero hidden surcharges. What you see is what you pay!</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Scroll Reveal Section 3: Supplies We Bring -->
+        <div class="about-scroll-block">
+          <div class="asb-head">
+            <svg><use href="#ic-leaf"/></svg>
+            <div>
+              <h3>Equipment & Supplies We Provide</h3>
+              <p>We bring our own professional, eco-friendly supplies to every single job!</p>
+            </div>
+          </div>
+
+          <div class="supplies-interactive-grid">
+
+            <div class="supply-hover-card">
+              <div class="shc-icon"><svg><use href="#ic-leaf"/></svg></div>
+              <div class="shc-info">
+                <h4>Eco-Friendly Products</h4>
+                <p>Safe for kids, pets & the environment</p>
+              </div>
+            </div>
+
+            <div class="supply-hover-card">
+              <div class="shc-icon"><svg><use href="#ic-mop"/></svg></div>
+              <div class="shc-info">
+                <h4>HEPA Vacuum</h4>
+                <p>Traps dust & allergens deep in carpets</p>
+              </div>
+            </div>
+
+            <div class="supply-hover-card">
+              <div class="shc-icon"><svg><use href="#ic-mop"/></svg></div>
+              <div class="shc-info">
+                <h4>Mop & Microfiber Bucket</h4>
+                <p>Streak-free floor washing system</p>
+              </div>
+            </div>
+
+            <div class="supply-hover-card">
+              <div class="shc-icon"><svg><use href="#ic-sparkle"/></svg></div>
+              <div class="shc-info">
+                <h4>Color-Coded Microfiber Cloths</h4>
+                <p>Zero cross-contamination between rooms</p>
+              </div>
+            </div>
+
+            <div class="supply-hover-card">
+              <div class="shc-icon"><svg><use href="#ic-bubbles"/></svg></div>
+              <div class="shc-info">
+                <h4>Streak-Free Glass Cleaner</h4>
+                <p>For mirrors, glass doors & windows</p>
+              </div>
+            </div>
+
+            <div class="supply-hover-card">
+              <div class="shc-icon"><svg><use href="#ic-spray"/></svg></div>
+              <div class="shc-info">
+                <h4>Bathroom Disinfectants</h4>
+                <p>Kills 99.9% of bathroom germs & mold</p>
+              </div>
+            </div>
+
+            <div class="supply-hover-card">
+              <div class="shc-icon"><svg><use href="#ic-spray"/></svg></div>
+              <div class="shc-info">
+                <h4>Multi-Surface Floor Cleaners</h4>
+                <p>Hardwood, tile, vinyl & laminate safe</p>
+              </div>
+            </div>
+
+            <div class="supply-hover-card">
+              <div class="shc-icon"><svg><use href="#ic-check"/></svg></div>
+              <div class="shc-info">
+                <h4>Protective Gloves & Safety Gear</h4>
+                <p>Hygienic single-use protection</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════ TAB: BOOK ══════════ -->
+    <div class="tab-panel" id="panel-book">
+      <div class="panel-hero panel-hero--pink">
+        <div class="ph-inner">
+          <div class="ph-deco">
+            <svg><use href="#ic-heart"/></svg>
+          </div>
+          <h2>Book a Cleaning</h2>
+          <p>Fill out the form and we'll be in touch super fast!</p>
+        </div>
+      </div>
+
+      <div class="panel-body">
+        <div class="book-layout">
+
+          <!-- Sidebar -->
+          <div class="book-sidebar">
+
+            <div class="contact-card">
+              <div class="cc-head">
+                <svg><use href="#ic-teddy"/></svg>
+                <h3>Get In Touch</h3>
+              </div>
+              <div class="cc-row">
+                <div class="cc-icon"><svg><use href="#ic-phone"/></svg></div>
+                <div>
+                  <p class="cc-label">Phone</p>
+                  <a href="tel:8259898501" class="cc-val">825-989-8501</a>
+                </div>
+              </div>
+              <div class="cc-row">
+                <div class="cc-icon"><svg><use href="#ic-mail"/></svg></div>
+                <div>
+                  <p class="cc-label">Email</p>
+                  <a href="mailto:ttcleancanada@outlook.com" class="cc-val">ttcleancanada@outlook.com</a>
+                </div>
+              </div>
+              <div class="cc-row">
+                <div class="cc-icon"><svg><use href="#ic-pin"/></svg></div>
+                <div>
+                  <p class="cc-label">Service Area</p>
+                  <p class="cc-val">Red Deer & surrounding areas</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="qr-card">
+              <div class="qr-card-head">
+                <svg><use href="#ic-heart"/></svg>
+                <div>
+                  <h4>Scan Me!</h4>
+                  <p>Great for flyers & business cards</p>
+                </div>
+              </div>
+              <div id="qrcode"></div>
+              <button id="downloadQR" class="btn-outline btn-sm">Download QR Code</button>
+            </div>
+
+          </div>
+
+          <!-- Form -->
+          <form id="contactForm" class="booking-form" novalidate>
+            <div class="form-section-label">
+              <svg><use href="#ic-heart"/></svg>
+              Your Details
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name <span class="req">*</span></label>
+                <input type="text" id="fname" placeholder="First name" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name <span class="req">*</span></label>
+                <input type="text" id="lname" placeholder="Last name" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" placeholder="your@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" placeholder="(825) 000-0000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="address">Address / Service Area</label>
+              <input type="text" id="address" placeholder="e.g. Red Deer, AB" />
+            </div>
+
+            <div class="form-section-label">
+              <svg><use href="#ic-spray"/></svg>
+              Service Details
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="serviceType">Service Type <span class="req">*</span></label>
+                <select id="serviceType" required>
+                  <option value="" disabled selected>Pick a service…</option>
+                  <option>Regular Residential Cleaning</option>
+                  <option>One-Time Deep Cleaning</option>
+                  <option>Move-In Cleaning</option>
+                  <option>Move-Out Cleaning</option>
+                  <option>Rental Property Turnover</option>
+                  <option>Apartment / Condo Cleaning</option>
+                  <option>Post-Renovation Cleaning</option>
+                  <option>Appliance Cleaning</option>
+                  <option>Baseboards / Windows / Trim</option>
+                  <option>Other / Not Sure</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="frequency">Frequency</label>
+                <select id="frequency">
+                  <option value="" disabled selected>How often?</option>
+                  <option>One-Time</option>
+                  <option>Weekly</option>
+                  <option>Bi-Weekly</option>
+                  <option>Monthly</option>
+                  <option>Not Sure Yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="preferredDate">Preferred Start Date</label>
+              <input type="date" id="preferredDate" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Extra Details</label>
+              <textarea id="message" rows="4" placeholder="Tell us about your home, any special requests, or questions…"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full" id="submitBtn">
+              <svg><use href="#ic-mail"/></svg>
+              Preview My Email & Send
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-logo">
+        <span class="logo-script">Tts</span>Clean
+        <svg class="footer-heart"><use href="#ic-heart"/></svg>
+      </p>
+      <p class="footer-tagline">Clean spaces. Happy faces.</p>
+      <p class="footer-copy">© 2025 TtsClean · Red Deer, Alberta</p>
+    </div>
+  </footer>
+
+  <!-- ═══ EMAIL MODAL ═══ -->
+  <div id="emailModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">
+        <svg><use href="#ic-heart-o"/></svg>
+        Close
+      </button>
+      <div class="modal-top">
+        <svg class="modal-icon"><use href="#ic-mail"/></svg>
+        <div>
+          <h2 id="modalTitle">Your Inquiry</h2>
+          <p>Pick how you'd like to send it below.</p>
+        </div>
+      </div>
+      <div class="email-preview" id="emailPreview"></div>
+      <div class="send-section">
+        <p class="send-label">Send via:</p>
+        <div class="send-btns">
+          <button id="sendGmail"   class="send-btn sg">  <img src="https://www.google.com/favicon.ico"   alt="" width="15"> Gmail</button>
+          <button id="sendOutlook" class="send-btn so">  <img src="https://outlook.com/favicon.ico"       alt="" width="15"> Outlook</button>
+          <button id="sendYahoo"   class="send-btn sy">  <img src="https://www.yahoo.com/favicon.ico"    alt="" width="15"> Yahoo</button>
+          <button id="sendDefault" class="send-btn sd">
+            <svg><use href="#ic-mail"/></svg> Email App
+          </button>
+          <button id="copyEmail"   class="send-btn sc">
+            <svg><use href="#ic-check"/></svg> Copy Text
+          </button>
+        </div>
+      </div>
+      <p id="copySuccess" class="copy-ok" hidden>Copied to clipboard!</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
